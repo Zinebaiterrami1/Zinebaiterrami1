@@ -1,5 +1,6 @@
 <!--Level 1: simple bio and stats -->
-<img width="2128" height="496" alt="image" src="https://github.com/user-attachments/assets/c69ece60-1596-4bc7-87ff-6ca5e553347d" />
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/645fa263-085d-4f9d-8032-b4a8128323d6" />
+
 
 ### Hi, I'm Zineb!
 
