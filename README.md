@@ -23,8 +23,5 @@
 
 <h3 align="left">🛠️ Tools & Technologies</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,mysql,postgres,redis,bash" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,mysql,postgres,redis,bash,github" />
 </p>
-
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Zinebaiterrami1?cardType=github&theme=dark&fontFamily=42dot%20Sans&preferLogin=false)](https://git.io/awesome-stats-card)
