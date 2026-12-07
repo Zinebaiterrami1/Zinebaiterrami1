@@ -11,4 +11,20 @@
 <br/>
 <br/>
 
+<h3 align="left">💻 Languages</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css" />
+</p>
+
+<h3 align="left">⚙️ Frameworks & Libraries</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,react" />
+</p>
+
+<h3 align="left">🛠️ Tools & Technologies</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,mysql,postgres,redis,bash" />
+</p>
+
+
 [![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Zinebaiterrami1?cardType=github&theme=dark&fontFamily=42dot%20Sans&preferLogin=false)](https://git.io/awesome-stats-card)
