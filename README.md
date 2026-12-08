@@ -9,19 +9,18 @@
 📚 Learning C/C++, Docker, Networking<br/>
 💭 Currently working on Ft_Transcendance project<br/>
 <br/>
-<br/>
 
 <h3 align="left">💻 Languages</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python" />
 </p>
 
 <h3 align="left">⚙️ Frameworks & Libraries</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django,react" />
+  <img src="https://skillicons.dev/icons?i=django" />
 </p>
 
 <h3 align="left">🛠️ Tools & Technologies</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,mysql,postgres,redis,bash,github" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,mysql,bash,github" />
 </p>
