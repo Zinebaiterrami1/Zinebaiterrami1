@@ -18,7 +18,7 @@
 <h3 align="left">⚙️ Frameworks & Libraries</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=django" height="48" alt="Django" />
-  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+   <img src="https://img.shields.io/badge/DRF-Django%20REST%20Framework-ff1709?style=for-the-badge&logo=django&logoColor=white" />
 </p>
 
 <h3 align="left">🛠️ Tools & Technologies</h3>
