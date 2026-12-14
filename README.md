@@ -17,7 +17,8 @@
 
 <h3 align="left">⚙️ Frameworks & Libraries</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django,django rest framework" />
+  <img src="https://skillicons.dev/icons?i=django" height="48" alt="Django" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" height="48" alt="Django REST Framework" />
 </p>
 
 <h3 align="left">🛠️ Tools & Technologies</h3>
