@@ -6,8 +6,8 @@
 
 👩🏻‍💻 Software Engineering student passionate about systems programming and problem solving<br/>
 🎓 Learning at 1337 (42 Network), Morocco<br/>
-📚 Learning C/C++, Docker, Networking<br/>
-💭 Currently working on Ft_Transcendance project<br/>
+📚 Learning Django, Python<br/>
+💭 Currently working on Ft_Transcendence project<br/>
 <br/>
 
 <h3 align="left">💻 Languages</h3>
@@ -17,7 +17,7 @@
 
 <h3 align="left">⚙️ Frameworks & Libraries</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django" />
+  <img src="https://skillicons.dev/icons?i=django,django rest framework" />
 </p>
 
 <h3 align="left">🛠️ Tools & Technologies</h3>
